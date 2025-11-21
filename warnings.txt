@@ -1,0 +1,345 @@
+   $   gradle wrapper --gradle-version 8.5
+
+Welcome to Gradle 9.2.0!
+
+Here are the highlights of this release:
+ - Windows ARM support
+ - Improved publishing APIs
+ - Better guidance for dependency verification failures
+
+For more details see https://docs.gradle.org/9.2.0/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+BUILD SUCCESSFUL in 4s
+1 actionable task: 1 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.2.0/userguide/configuration_cache_enabling.html
+
+ <(base)> msfz751@msi-cachyos-x8664 [Thu Nov 20 06:22 PM]:
+/  /storage/develop/osp-worskspace-gradle 
+   $   ./gradlew build           # Build all projects
+Downloading https://services.gradle.org/distributions/gradle-8.5-bin.zip
+............10%.............20%............30%.............40%.............50%............60%.............70%.............80%............90%.............100%
+
+Welcome to Gradle 8.5!
+
+Here are the highlights of this release:
+ - Support for running on Java 21
+ - Faster first use with Kotlin DSL
+ - Improved error and warning messages
+
+For more details see https://docs.gradle.org/8.5/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+> Task :osp:compileJava
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/tools/FunctionEditor.java:98: error: unmappable character (0xBA) for encoding UTF-8
+        public final static String DEGREES = "�"; //$NON-NLS-1$
+                                              ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/jibble/epsgraphics/EpsGraphics2D.java:1247: warning: [removal] finalize() in Graphics has been deprecated and marked for removal
+  public void finalize() {
+              ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/jibble/epsgraphics/EpsGraphics2D.java:1248: warning: [removal] finalize() in Graphics has been deprecated and marked for removal
+    super.finalize();
+         ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/ComplexDataset.java:793: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+         return new Double(xpoints[rowIndex]);
+                ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/ComplexDataset.java:795: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+         return new Double(re_points[rowIndex]);
+                ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/ComplexDataset.java:797: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+         return new Double(im_points[rowIndex]);
+                ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/ComplexDataset.java:799: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+    return new Double(0);
+           ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Dataset.java:736: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      return new Double(xpoints[rowIndex]);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Dataset.java:742: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+    return new Double(ypoints[rowIndex]);
+           ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XML.java:609: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+        return new Double(val);
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XML.java:617: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+        return new Double(val);
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XML.java:628: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+        return new Integer(val);
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XML.java:636: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+        return new Integer(val);
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XML.java:647: warning: [removal] Boolean(boolean) in Boolean has been deprecated and marked for removal
+        return new Boolean(val);
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XML.java:655: warning: [removal] Boolean(boolean) in Boolean has been deprecated and marked for removal
+        return new Boolean(val);
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/OSPFrame.java:72: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+  public static JFileChooser getChooser() {
+                             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/OSPFrame.java:306: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+  public void show() {
+              ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/AbstractSimulation.java:99: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+  public void startAnimation() {
+              ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/AbstractSimulation.java:129: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+  public void stopAnimation() {
+              ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/AbstractSimulation.java:174: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+  public void initializeAnimation() {
+              ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/AbstractSimulation.java:205: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+  public void resetAnimation() {
+              ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XMLTable.java:504: warning: [removal] Boolean(boolean) in Boolean has been deprecated and marked for removal
+              Boolean bool = new Boolean(combo.getSelectedIndex()==0);
+                             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XMLTable.java:771: warning: [removal] Boolean(boolean) in Boolean has been deprecated and marked for removal
+                    Boolean bool = new Boolean(combo.getSelectedIndex()==0);
+                                   ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/OSPControlTable.java:101: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      valueCache.put(par, new Double(val)); // store last good value
+                          ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/OSPControlTable.java:113: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+    valueCache.put(par, new Double(val)); // store last good value
+                        ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/OSPControlTable.java:161: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      valueCache.put(par, new Double(val));
+                          ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/OSPControlTable.java:173: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      valueCache.put(par, new Double(val));
+                          ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/OSPControlTable.java:192: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+    valueCache.put(par, new Double(dval));
+                        ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/OSPControlTable.java:236: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      valueCache.put(par, new Double(val));
+                          ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/OSPControlTable.java:253: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      valueCache.put(par, new Double(val));
+                          ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XMLControlElement.java:306: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+        return new Integer(intValue(prop));
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XMLControlElement.java:308: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+        return new Double(doubleValue(prop));
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XMLControlElement.java:310: warning: [removal] Boolean(boolean) in Boolean has been deprecated and marked for removal
+        return new Boolean(booleanValue(prop));
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XMLControlElement.java:1032: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      count = new Integer(0);
+              ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XMLControlElement.java:1034: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+    count = new Integer(count.intValue()+1);
+            ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XMLControlElement.java:1587: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+          Array.set(array, n, new Integer(val));
+                              ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XMLControlElement.java:1594: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+          Array.set(array, n, new Double(val));
+                              ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XMLControlElement.java:1601: warning: [removal] Boolean(boolean) in Boolean has been deprecated and marked for removal
+          Array.set(array, n, new Boolean(val));
+                              ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/controls/XMLTableModel.java:166: warning: [removal] Character(char) in Character has been deprecated and marked for removal
+          Character c = new Character(s.charAt(0));
+                        ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/axes/CartesianType1.java:278: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+    xticks.add(new Double(position));
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/axes/CartesianType1.java:296: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+    yticks.add(new Double(position));
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/axes/CartesianType1.java:1041: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+            grid.add(new Double(logval));
+                     ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/axes/CartesianType1.java:1044: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+          grid.add(new Double(logval));
+                   ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/axes/CartesianType1.java:1047: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+        grid.add(new Double(logval));
+                 ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/media/core/NumberField.java:294: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      minValue = new Double(min);
+                 ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/media/core/NumberField.java:307: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      maxValue = new Double(max);
+                 ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/dialogs/DecimalField.java:98: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+    minValue = new Double(min);
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/dialogs/DecimalField.java:107: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+    maxValue = new Double(max);
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/ArrayTableModel.java:375: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      return new Integer(row+firstRow);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/ArrayTableModel.java:384: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      return new Integer(intArray1[row]);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/ArrayTableModel.java:391: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      return new Integer(intArray2[row][col]);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/ArrayTableModel.java:394: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      return new Double(doubleArray1[row]);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/ArrayTableModel.java:401: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      return new Double(doubleArray2[row][col]);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/ArrayTableModel.java:414: warning: [removal] Boolean(boolean) in Boolean has been deprecated and marked for removal
+      return new Boolean(booleanArray1[row]);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/ArrayTableModel.java:421: warning: [removal] Boolean(boolean) in Boolean has been deprecated and marked for removal
+      return new Boolean(booleanArray2[row][col]);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/DataRowModel.java:279: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      return new Integer(row+firstRowIndex);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/DataRowModel.java:296: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      return new Double(array[column-1]);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/DataRowModel.java:303: warning: [removal] Byte(byte) in Byte has been deprecated and marked for removal
+      return new Byte(array[column-1]);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/DataRowModel.java:310: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      return new Integer(array[column-1]);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/DataTable.java:732: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+          return new Integer(rowIndex);
+                 ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/OSPDialog.java:33: warning: [removal] JApplet in javax.swing has been deprecated and marked for removal
+  public static JApplet applet;
+                ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/OSPDialog.java:83: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+  public void show() {
+              ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/GUIUtils.java:37: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+  public static String parseTeX(String input) {
+                       ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/GUIUtils.java:47: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+  public static String removeSubscripting(String input) {
+                       ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:164: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+        Double prioroccurrences = bins.get(new Integer(binNumber));
+                                           ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:166: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+          bins.put(new Integer(binNumber), new Double(numberOfoccurrences));
+                   ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:166: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+          bins.put(new Integer(binNumber), new Double(numberOfoccurrences));
+                                           ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:169: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+          bins.put(new Integer(binNumber), new Double(numberOfoccurrences));
+                   ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:169: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+          bins.put(new Integer(binNumber), new Double(numberOfoccurrences));
+                                           ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:249: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+    Double occurrences = bins.get(new Integer(binNumber));
+                                  ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:251: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      bins.put(new Integer(binNumber), new Double(numberOfoccurrences));
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:251: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      bins.put(new Integer(binNumber), new Double(numberOfoccurrences));
+                                       ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:255: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      bins.put(new Integer(binNumber), new Double(numberOfoccurrences));
+               ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:255: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      bins.put(new Integer(binNumber), new Double(numberOfoccurrences));
+                                       ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:703: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      return new Double(((Integer) entry.getKey()).doubleValue()*binWidth+binWidth/2.0+binOffset);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:707: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      return new Double(d.doubleValue()/sum);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:829: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      Integer binNumber = new Integer(i);
+                          ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:850: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      Integer binNumber = new Integer(i+iStart);
+                          ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/Histogram.java:872: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      Integer binNumber = new Integer(i+iStart);
+                          ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display/OSPRuntime.java:84: warning: [removal] JApplet in javax.swing has been deprecated and marked for removal
+  public static JApplet applet;
+                ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/display2d/GridTableModel.java:66: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      return new Integer(rowIndex);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/tools/Resource.java:41: warning: [removal] AudioClip in java.applet has been deprecated and marked for removal
+  private AudioClip clip;
+          ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/tools/Resource.java:262: warning: [removal] AudioClip in java.applet has been deprecated and marked for removal
+  public AudioClip getAudioClip() {
+         ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/tools/Resource.java:264: warning: [removal] Applet in java.applet has been deprecated and marked for removal
+      clip = Applet.newAudioClip(getURL());
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/ejs/control/MethodWithOneParameter.java:71: warning: [removal] Boolean(boolean) in Boolean has been deprecated and marked for removal
+        parameter = new Boolean(value.getBoolean());
+                    ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/ejs/control/MethodWithOneParameter.java:74: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+        parameter = new Double(value.getDouble());
+                    ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/ejs/control/MethodWithOneParameter.java:77: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+        parameter = new Integer(value.getInteger());
+                    ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/ejs/control/swing/ControlSlider.java:320: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+        table.put(new Integer(i), new javax.swing.JLabel(ticksFormat.format(minimum+i/scale)));
+                  ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/ejs/control/swing/ControlSound.java:19: warning: [removal] AudioClip in java.applet has been deprecated and marked for removal
+  private AudioClip clip = null;
+          ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/ejs/control/swing/ControlSound.java:62: warning: [removal] Applet in java.applet has been deprecated and marked for removal
+      clip = Applet.newAudioClip(url);
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/ejs/control/ParsedEjsControl.java:66: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      return new Integer(super.getInt(var));
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/ejs/control/ParsedEjsControl.java:68: warning: [removal] Double(double) in Double has been deprecated and marked for removal
+      return new Double(super.getDouble(var));
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/ejs/control/ParsedEjsControl.java:70: warning: [removal] Boolean(boolean) in Boolean has been deprecated and marked for removal
+      return new Boolean(super.getBoolean(var));
+             ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/ejs/control/EjsControlFrame.java:204: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+  public OSPFrame getFrame() {
+                  ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/ejs/LauncherApplet.java:22: warning: [removal] JApplet in javax.swing has been deprecated and marked for removal
+public class LauncherApplet extends JApplet {
+                                    ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/tools/DataTool.java:1130: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+          Integer id = new Integer(nextData.getID());
+                       ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/tools/DataTool.java:1138: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+                id = new Integer(dataset.getID());
+                     ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/tools/FunctionTool.java:265: warning: [removal] Boolean(boolean) in Boolean has been deprecated and marked for removal
+    firePropertyChange("visible", null, new Boolean(vis)); //$NON-NLS-1$
+                                        ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/tools/DataToolTable.java:999: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      Integer colInt = new Integer(cols[i]);
+                       ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/tools/DataToolTable.java:1060: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      workingRows.put(new Integer(workingIndex++), new Integer(i));
+                      ^
+/storage/develop/osp-worskspace-gradle/00-core/osp/src/org/opensourcephysics/tools/DataToolTable.java:1060: warning: [removal] Integer(int) in Integer has been deprecated and marked for removal
+      workingRows.put(new Integer(workingIndex++), new Integer(i));
+                                                   ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files additionally use or override a deprecated API that is marked for removal.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+100 warnings
+only showing the first 100 warnings, of 108 total; use -Xmaxwarns if you would like to see more

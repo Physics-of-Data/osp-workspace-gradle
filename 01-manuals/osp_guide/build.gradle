@@ -1,0 +1,72 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'org.opensourcephysics'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+// Use existing src directory structure
+sourceSets {
+    main {
+        java {
+            srcDirs = ['src']
+        }
+        resources {
+            srcDirs = ['lib']  // If lib contains resources
+        }
+    }
+}
+
+dependencies {
+    // Depend on the core OSP library
+    implementation project(':osp')
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_11
+    targetCompatibility = JavaVersion.VERSION_11
+}
+
+// // Configure the main class if you have one
+  application {
+      // Use -PmainClass property if provided, otherwise use default
+      mainClass = project.hasProperty('mainClass') ?
+          project.property('mainClass') :
+          'org.opensourcephysics.manual.ch02.SHOApp'
+  }
+
+
+  // Create custom tasks for other apps
+  task runSHOApp(type: JavaExec) {
+      group = 'application'
+      description = 'Run SHOApp'
+      classpath = sourceSets.main.runtimeClasspath
+      mainClass = 'org.opensourcephysics.manual.ch02.SHOApp'
+  }
+
+
+  task runBall3D(type: JavaExec) {
+      group = 'application'
+      description = 'Run Ball3DApp'
+      classpath = sourceSets.main.runtimeClasspath
+      mainClass = 'org.opensourcephysics.manual.ch02.Ball3DApp'
+  }
+
+  task runInteraction(type: JavaExec) {
+      group = 'application'
+      description = 'Run InteractionApp'
+      classpath = sourceSets.main.runtimeClasspath
+      mainClass = 'org.opensourcephysics.manual.ch02.InteractionApp'
+  }
+
+  task runPlotFrame(type: JavaExec) {
+      group = 'application'
+      description = 'Run PlotFrameApp'
+      classpath = sourceSets.main.runtimeClasspath
+      mainClass = 'org.opensourcephysics.manual.ch02.PlotFrameApp'
+  }

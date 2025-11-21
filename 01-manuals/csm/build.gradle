@@ -1,0 +1,38 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'org.opensourcephysics'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+// Use existing src directory structure
+sourceSets {
+    main {
+        java {
+            srcDirs = ['src']
+        }
+        resources {
+            srcDirs = ['lib']  // If lib contains resources
+        }
+    }
+}
+
+dependencies {
+    // Depend on the core OSP library
+    implementation project(':osp')
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_11
+    targetCompatibility = JavaVersion.VERSION_11
+}
+
+// Configure the main class if you have one
+// application {
+//     mainClass = 'org.opensourcephysics.csm.MainClass'
+// }

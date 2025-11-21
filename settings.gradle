@@ -1,0 +1,11 @@
+rootProject.name = 'osp-workspace'
+
+// Include all projects
+include 'osp'
+include 'csm'
+include 'osp_guide'
+
+// Map project names to their actual directories
+project(':osp').projectDir = file('00-core/osp')
+project(':csm').projectDir = file('01-manuals/csm')
+project(':osp_guide').projectDir = file('01-manuals/osp_guide')
